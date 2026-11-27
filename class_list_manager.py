@@ -5,8 +5,8 @@ names = ["Sara", "Noura", "Lama", "Reem", "Amal", "Lama"]
 
 # ===== Each student adds her function BELOW this line =====
 # Written by: Shahad (task 1)
-def count_names(names):
-    return len(names)
+def count_names(names):  
+    return len(names)  
 
 def main():
     print("Welcome to the Class List Manager!")
