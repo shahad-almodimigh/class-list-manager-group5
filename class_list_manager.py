@@ -12,12 +12,16 @@ def count_names(names):
 def sort_names(names):
     return sorted(names)
 
-
+# Written by: Aljohara (Task 2)
+def search_name(names, name):
+    return name in names 
+    
 def main():
     print("Welcome to the Class List Manager!")
     print("Class list:", names)
     print("Number of names:", count_names(names))
     print("Sorted names:", sort_names(names))
+    print("Is Sara in the list?", search_name(names, "Sara"))
     # Each student calls her function here, for example:
     # print("Number of names:", count_names(names))
 
