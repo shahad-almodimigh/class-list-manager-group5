@@ -8,7 +8,7 @@ names = ["Sara", "Noura", "Lama", "Reem", "Amal", "Lama"]
 def count_names(names):  
     return len(names)  
 
-# Written by: Mashael (Task 3)
+# Written by: Mashael (Task 3) 
 def sort_names(names):
     return sorted(names)
 
