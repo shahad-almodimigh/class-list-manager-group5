@@ -21,6 +21,7 @@ def to_upper(names):
     return [name.upper() for name in names]
 
 
+
 def main():
     print("Welcome to the Class List Manager!")
     print("Class list:", names)
