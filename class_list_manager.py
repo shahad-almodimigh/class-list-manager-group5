@@ -15,13 +15,19 @@ def sort_names(names):
 # Written by: Aljohara (Task 2)
 def search_name(names, name):
     return name in names 
-    
+
+# Written by: Renad (task 6)
+def to_upper(names):
+    return [name.upper() for name in names]
+
+
 def main():
     print("Welcome to the Class List Manager!")
     print("Class list:", names)
     print("Number of names:", count_names(names))
     print("Sorted names:", sort_names(names))
     print("Is Sara in the list?", search_name(names, "Sara"))
+    print("Uppercase names:", to_upper(names))
     # Each student calls her function here, for example:
     # print("Number of names:", count_names(names))
 
